@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aurora Arabia | Special Offers</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="airline.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+                <h1>Aurora Arabia</h1>
+                <p>At your service</p>
+                <img src="Aurora_Arabia.svg" alt="Aurora Arabia Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="booking.html">Book Flight</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li> <a href="discover.html"> Discover </a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="offers-header">
+                <h1>Special Offers &amp; Discounts &amp; Calculator</h1>
+            </section>
+
+            <section class="base-prices-table">
+    <h2>Flight Prices</h2>
+    <table class="offers-table">
+        <thead>
+            <tr>
+                <th>Destination</th>
+                <th>One-Way Ticket</th>
+                <th>Round Trip Ticket</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Albahah (ABT)</td>
+                <td>500 SR</td>
+                <td>900 SR</td>
+            </tr>
+            <tr>
+                <td>Dammam (DMM)</td>
+                <td>1000 SR</td>
+                <td>1800 SR</td>
+            </tr>
+            <tr>
+                <td>Jeddah (JED)</td>
+                <td>1000 SR</td>
+                <td>1800 SR</td>
+            </tr>
+            <tr>
+                <td>Riyadh (RUH)</td>
+                <td>1500 SR</td>
+                <td>2700 SR</td>
+            </tr>
+            <tr>
+                <td>Medinah (MED)</td>
+                <td>1000 SR</td>
+                <td>1800 SR</td>
+            </tr>
+            <tr>
+                <td>Gizan (GIZ)</td>
+                <td>1000 SR</td>
+                <td>1800 SR</td>
+            </tr>
+            <tr>
+                <td>Taif (TIF)</td>
+                <td>1500 SR</td>
+                <td>2700 SR</td>
+            </tr>
+            <tr>
+                <td>Abha (AHB)</td>
+                <td>2000 SR</td>
+                <td>3600 SR</td>
+            </tr>
+            <tr>
+                <td>Alula (ULA)</td>
+                <td>2000 SR</td>
+                <td>3600 SR</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+            <section class="discount-groups-table">
+                <h2>Discount Groups</h2>
+                <table class="offers-table">
+                    <thead>
+                        <tr>
+                            <th>Eligibility</th>
+                            <th>Discount Amount</th>
+                            <th>Requirements</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Disabled Individuals</td>
+                            <td>10%</td>
+                            <td>Valid disability certificate, discount applies to one accompanying caregiver too.</td>
+                        </tr>
+                        <tr>
+                            <td>Saudi Nationals</td>
+                            <td>5%</td>
+                            <td>Saudi National ID.</td>
+                        </tr>
+                        <tr>
+                            <td>University Students</td>
+                            <td>10%</td>
+                            <td>Valid student ID, discount applies to a single one-way ticket only.</td>
+                        </tr>
+                        <tr>
+                            <td>Family Trip</td>
+                            <td>30%</td>
+                            <td>For parents with children 12 &amp; below, minimum 3 tickets.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="discount-calculator">
+                <h2>Compounded Discount Calculator</h2>
+                <form id="calculator-form">
+                    <div class="offers-form-group">
+                        <label for="destination">Select Destination:</label>
+                        <select id="destination" name="destination" required>
+                            <option value="">Choose destination...</option>
+                            <option value="500">Albahah (ABT)</option>
+                            <option value="1000">Dammam (DMM)</option>
+                            <option value="1000">Jeddah (JED)</option>
+                            <option value="1500">Riyadh (RUH)</option>
+                            <option value="1000">Medinah (MED)</option>
+                            <option value="1000">Gizan (GIZ)</option>
+                            <option value="1500">Taif (TIF)</option>
+                            <option value="2000">Abha (AHB)</option>
+                            <option value="2000">Alula (ULA)</option>
+                        </select>
+                    </div>
+
+                    <div class="offers-form-group">
+                        <label for="ticket-type">Ticket Type:</label>
+                        <select id="ticket-type" name="ticket-type" required>
+                            <option value="1">One-Way Ticket</option>
+                            <option value="1.8">Round Trip Ticket</option>
+                        </select>
+                    </div>
+
+                    <div class="offers-form-group">
+                        <label for="no-of-passengers">Number of Passengers:</label>
+                        <input type="number" id="no-of-passengers" name="no-of-passengers" min="1" value="1" max="20" required>
+                    </div>
+
+                    <div class="discount-groups-form">
+                        <h3>Select Applicable Discounts:</h3>
+                        <div class="discount-groups-form-checkboxes">
+                            <label>
+                                <input type="checkbox" name="discount" value="0.1">Disabled Individuals
+                            </label>
+                            <label>
+                                <input type="checkbox" name="discount" value="0.05">Saudi Nationals
+                            </label>
+                            <label>
+                                <input type="checkbox" name="discount" value="0.1" id="university-discount">University Students
+                            </label>
+                            <label>
+                                <input type="checkbox" name="discount" value="0.3" id="family-discount">Family Trip
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="button" id="calculator">Calculate Price</button>
+
+                    <div class="calc-results">
+                        <div class="result-line">
+                            <p>Base Price:</p>
+                            <span id="base-price">0 SR</span>
+                        </div>
+                        <div class="result-line">
+                            <p>Total Discount:</p>
+                            <span id="total-discount">0%</span>
+                        </div>
+                        <div class="result-line res-emph">
+                            <p>Final Price:</p>
+                            <span id="final-price">0 SR</span>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </main>
+        
+        <footer>
+            <div class="footer-nav">
+                <nav>
+                    <ul>
+                        <li><a href="home.html">Homepage</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="booking.html">Book Flight</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li> <a href="discover.html"> Discover </a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:info@AuroraArabia.com">info@AuroraArabia.com</a></p>
+                <p>Phone: <a href="tel:+966-654-7578-34">+966-654-7578-34</a></p>
+                <p> All the right belongs to &copy; Aurora Arabia </p>
+            </div>
+        </footer>
+        
+    </body>
+</html>

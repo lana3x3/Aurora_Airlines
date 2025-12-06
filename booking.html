@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aurora Arabia | Flight Booking</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="airline.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+                <h1>Aurora Arabia</h1>
+                <p>At your service</p>
+                <img src="Aurora_Arabia.svg" alt="Aurora Arabia Airlines Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="booking.html">Book Flight</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="discover.html">Discover</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1 class="h1">✈ Fly with Aurora</h1>
+            
+        
+            <form id="bookingFlight" action="http://www.deitel.com" onsubmit="return validateForm()" method="post">
+                <div class="tripType" id="tripType">
+                    <input type="radio" name="trip" id="oneway" value="One Way" checked>
+                    <label for="oneway" class="btn">One Way</label>
+
+                    <input type="radio" name="trip" id="roundtrip" value="Round Trip">
+                    <label for="roundtrip" class="btn">Round Trip</label>
+                </div>
+
+       
+                <div class="form-group">
+                    <p class="formid">
+                        <label for="name"> Name</label>
+                        <input type="text" size="25" name="name" id="name" placeholder="Passenger full name" required>
+                    </p>
+                    <p class="formid">
+                        <label for="birth"> Birthday</label>
+                        <input type="date" name="birth" id="birth" size="25" required>
+                    </p>
+                    <p class="formid">
+                        <label for="email"> Email</label>
+                        <input type="email" name="email" placeholder="name@gmail.com" id="email" required>
+                    </p>
+                    <p class="formid">
+                        <label for="password"> Password</label>
+                        <input type="password" name="password" id="password" size="25" minlength="8" required>
+                    </p>
+                    <p>
+                        <label for="telephone"> Telephone</label>
+                        <input type="tel" pattern="\+9665[0-9]{8}" id="telephone" name="telephone" placeholder="+9665XXXXXXXX" required>
+                    </p>
+                   
+                </div>
+
+               <div class="form-group">
+                <p>
+                        <label for="fromlist"> From (city):</label>
+                        <select id="fromlist" name="fromcity" required>
+                            <option value="">Select City</option>
+                            <option value="ABT">Albahah (ABT)</option>
+                            <option value="DMM">Dammam (DMM)</option>
+                            <option value="JED">Jeddah (JED)</option>
+                            <option value="RUH">Riyadh (RUH)</option>
+                            <option value="MED">Medinah (MED)</option>
+                            <option value="GIZ">Gizan (GIZ)</option>
+                            <option value="AHB">Abha (AHB)</option>
+                            <option value="TIF">Taif (TIF)</option>
+                            <option value="ULH">Alula (ULA)</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="tolist"> To (city):</label>
+                        <select id="tolist" name="tocity" required>
+                            <option value="">Select City</option>
+                            <option value="ABT">Albahah (ABT)</option>
+                            <option value="DMM">Dammam (DMM)</option>
+                            <option value="JED">Jeddah (JED)</option>
+                            <option value="RUH">Riyadh (RUH)</option>
+                            <option value="MED">Medinah (MED)</option>
+                            <option value="GIZ">Gizan (GIZ)</option>
+                            <option value="AHB">Abha (AHB)</option>
+                            <option value="TIF">Taif (TIF)</option>
+                            <option value="ULH">Alulah (ULA)</option>
+                        </select>
+                    </p>
+                </div>
+
+                <p>
+                    <label for="flightDate"> 🗓Flight Date:</label>
+                    <input type="date" id="flightDate" name="flightDate" required>
+                </p>
+
+                <div id="returndatechecking">
+                    <p>
+                        <label for="returnDate"> 🗓Return Date:</label>
+                        <input type="date" id="returnDate" name="returnDate">
+                    </p>
+                </div>
+
+                <p>
+                    <label for="passengers">💺Passengers:</label>
+                    <input type="number" id="passengers" name="passengers" min="1" max="20" value="1" required>
+                </p>
+
+                <p>
+                    <label for="flightclass"> Flight Class</label>
+                    <select id="flightclass" name="flightclass" required>
+                        <option value="">Select a class</option>
+                        <option value="Economy class">Economy class</option>
+                        <option value="Business class">Business class</option>
+                        <option value="First class">First class</option>
+                    </select>
+                </p>
+
+                <p>
+                    <input type="submit" value="Submit">
+                </p>
+                
+            </form>
+        </main>
+
+        <footer>
+            <div class="footer-nav">
+                <nav>
+                    <ul>
+                        <li><a href="home.html">Homepage</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="booking.html">Book Flight</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li><a href="discover.html">Discover</a></li>
+                    </ul>
+                </nav>
+            </div>
+           <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:info@AuroraArabia.com">info@AuroraArabia.com</a></p>
+                <p>Phone: <a href="tel:+966-654-7578-34">+966-654-7578-34</a></p>
+                <p>All the right belongs to &copy; Aurora Arabia</p>
+           </div>
+        </footer>
+    </body>
+</html>
